@@ -1,0 +1,15 @@
+{
+  "name": "toastlink-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted URL shortener powered by Cloudflare Workers and KV.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.23.0"
+  }
+}
